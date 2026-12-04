@@ -78,7 +78,7 @@ education:
       title: Foundations and Applications of Modal Type Theories
       description: >-
         A series of studies of modal type theories in different styles, with applications in meta-programming
-
+        <p/>
         This thesis has received the <a href="https://people.cs.nott.ac.uk/pszgmh/jfp-bird-award.html">Richard Bird Distinguished Dissertation Award</a>!
       code: https://hustmphrrr.github.io/mech-type-theories/
       slides: /asset/slides/defense.pdf
