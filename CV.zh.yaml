@@ -73,6 +73,8 @@ education:
       title: Foundations and Applications of Modal Type Theories
       description: >-
         研究不同类型的模态类型论及其在元编程领域的应用
+
+        本篇论文荣获了<a href="https://people.cs.nott.ac.uk/pszgmh/jfp-bird-award.html">“理查德·伯德杰出学位论文奖”（Richard Bird Distinguished Dissertation Award）</a>！
       code: https://hustmphrrr.github.io/mech-type-theories/
       slides: /asset/slides/defense.pdf
       link: /asset/pdf/thesis.pdf
